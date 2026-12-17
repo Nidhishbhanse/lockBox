@@ -17,6 +17,21 @@ analysis through an interactive terminal interface.
 - Command history and autocomplete
 - Integrated command guide
 
+## Screenshots
+
+### Terminal Interface
+![Terminal](screenshots/terminal.png)
+
+### Cryptographic Hashing
+![Hashing](screenshots/hashing.png)
+
+### Password Security
+![Password Security](screenshots/password-security.png)
+
+### Analytics
+![Analytics](screenshots/analytics.png)
+
+
 ## Technology Stack
 
 - Python
