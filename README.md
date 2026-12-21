@@ -43,6 +43,19 @@ analysis through an interactive terminal interface.
 
 ## Installation
 
+### Prerequisites
+
+- Windows (the application currently uses Windows-specific font loading)
+- Python 3 with Tkinter support
+- Git, if cloning from the command line
+
+Clone the repository and enter the project folder:
+
+```bash
+git clone https://github.com/Nidhishbhanse/lockBox.git
+cd lockBox
+```
+
 Install the required dependencies:
 
 ```bash
