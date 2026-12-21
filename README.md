@@ -83,9 +83,24 @@ python main.py
 | `version` | Display application version |
 | `exit` | Close the application |
 
+## Command Examples
+
+Enter these commands at the `.lockBox_>` prompt after launching the application:
+
+```text
+help
+hash sha256 hello
+strength DemoOnly123!
+estimate alnum 12
+version
+```
+
+Use the Up and Down arrow keys to navigate command history and Tab to autocomplete a command name.
+
 ## Disclaimer
 
 This project is intended for educational purposes.
+Use fictional sample passwords and avoid entering real credentials. Commands and their input are visible in the terminal and retained in session history; `clear` only clears the displayed output.
 Attack simulations use fictional samples.
 Estimated cracking times are theoretical, not actual benchmarks.
 
